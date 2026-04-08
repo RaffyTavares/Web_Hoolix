@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sobre Hoolix - Conoce nuestro equipo, misión, visión y valores como agencia digital">
+    <meta name="keywords" content="sobre nosotros, equipo, agencia digital, misión, visión">
+    
+    <!-- Título de la página -->
+    <title>Nosotros - Hoolix | Agencia Digital</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="css/estilos.css">
+    
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- ========================================
+         ENCABEZADO Y NAVEGACIÓN PRINCIPAL
+         ======================================== -->
+    <header class="encabezado" id="encabezado">
+        <nav class="navegacion contenedor">
+            <!-- Logo de la empresa -->
+            <div class="navegacion__logo">
+                <a href="index.html" class="logo">
+                    <span class="logo__texto">Hoolix</span>
+                    <span class="logo__punto">.</span>
+                </a>
+            </div>
+            
+            <!-- Menú de navegación principal -->
+            <ul class="navegacion__menu" id="menu-navegacion">
+                <li class="navegacion__item">
+                    <a href="index.html" class="navegacion__enlace">Inicio</a>
+                </li>
+                <li class="navegacion__item">
+                    <a href="servicios.html" class="navegacion__enlace">Servicios</a>
+                </li>
+                <li class="navegacion__item">
+                    <a href="portafolio.html" class="navegacion__enlace">Portafolio</a>
+                </li>
+                <li class="navegacion__item">
+                    <a href="nosotros.html" class="navegacion__enlace navegacion__enlace--activo">Nosotros</a>
+                </li>
+                <li class="navegacion__item">
+                    <a href="contacto.html" class="navegacion__enlace navegacion__enlace--destacado">Contacto</a>
+                </li>
+            </ul>
+            
+            <!-- Botón hamburguesa para menú móvil -->
+            <button class="navegacion__toggle" id="boton-menu" aria-label="Abrir menú de navegación">
+                <span class="navegacion__toggle-linea"></span>
+                <span class="navegacion__toggle-linea"></span>
+                <span class="navegacion__toggle-linea"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ========================================
+         BANNER DE PÁGINA INTERNA
+         ======================================== -->
+    <section class="banner-interno">
+        <div class="contenedor">
+            <div class="banner-interno__contenido">
+                <h1 class="banner-interno__titulo">Sobre Nosotros</h1>
+                <p class="banner-interno__descripcion">
+                    Conoce el equipo detrás de las experiencias digitales excepcionales
+                </p>
+                <!-- Breadcrumb / Ruta de navegación -->
+                <nav class="breadcrumb">
+                    <a href="index.html" class="breadcrumb__enlace">Inicio</a>
+                    <span class="breadcrumb__separador">/</span>
+                    <span class="breadcrumb__actual">Nosotros</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN QUIÉNES SOMOS
+         ======================================== -->
+    <section class="quienes-somos">
+        <div class="contenedor">
+            <div class="quienes-somos__contenido">
+                <!-- Imagen corporativa -->
+                <div class="quienes-somos__imagen">
+                    <img src="img/QuienesSomos.jpg" alt="Equipo Hoolix - Quiénes Somos" class="quienes-somos__foto">
+                </div>
+                
+                <!-- Información de la empresa -->
+                <div class="quienes-somos__info">
+                    <span class="seccion__etiqueta">Quiénes somos</span>
+                    <h2 class="seccion__titulo">
+                        Agencia digital con pasión por la innovación
+                    </h2>
+                    <p class="quienes-somos__descripcion">
+                        Hoolix nace de la visión de transformar la manera en que las empresas 
+                        se conectan con sus audiencias en el mundo digital. Somos un equipo 
+                        multidisciplinario de creativos, diseñadores, desarrolladores y 
+                        estrategas digitales apasionados por crear experiencias que impactan.
+                    </p>
+                    <p class="quienes-somos__descripcion">
+                        Con más de 5 años de experiencia en el mercado, hemos trabajado con 
+                        empresas de diversos sectores, desde startups innovadoras hasta 
+                        corporaciones establecidas, ayudándolas a alcanzar sus objetivos 
+                        digitales y superar sus expectativas.
+                    </p>
+                    
+                    <!-- Valores destacados -->
+                    <div class="valores-rapidos">
+                        <div class="valor-rapido">
+                            <i class="fas fa-star"></i>
+                            <div>
+                                <strong>Excelencia</strong>
+                                <p>Calidad en cada detalle</p>
+                            </div>
+                        </div>
+                        <div class="valor-rapido">
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <strong>Innovación</strong>
+                                <p>Tecnología de vanguardia</p>
+                            </div>
+                        </div>
+                        <div class="valor-rapido">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <strong>Compromiso</strong>
+                                <p>Tu éxito es nuestro éxito</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN MISIÓN Y VISIÓN
+         ======================================== -->
+    <section class="mision-vision">
+        <div class="contenedor">
+            <div class="mision-vision__grid">
+                <!-- Misión -->
+                <div class="tarjeta-mv">
+                    <div class="tarjeta-mv__icono">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="tarjeta-mv__titulo">Nuestra Misión</h3>
+                    <p class="tarjeta-mv__descripcion">
+                        Empoderar a las empresas a través de soluciones digitales innovadoras 
+                        que combinan diseño excepcional, tecnología de vanguardia y estrategias 
+                        efectivas, creando experiencias que transforman negocios y conectan 
+                        marcas con sus audiencias de manera significativa.
+                    </p>
+                </div>
+                
+                <!-- Visión -->
+                <div class="tarjeta-mv">
+                    <div class="tarjeta-mv__icono">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="tarjeta-mv__titulo">Nuestra Visión</h3>
+                    <p class="tarjeta-mv__descripcion">
+                        Ser la agencia digital líder en América Latina reconocida por nuestra 
+                        capacidad de transformar ideas en soluciones digitales excepcionales, 
+                        impulsando el crecimiento sostenible de nuestros clientes y estableciendo 
+                        nuevos estándares de excelencia en la industria digital.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN VALORES
+         ======================================== -->
+    <section class="valores">
+        <div class="contenedor">
+            <!-- Encabezado de la sección -->
+            <div class="seccion__encabezado">
+                <span class="seccion__etiqueta">Nuestros valores</span>
+                <h2 class="seccion__titulo">
+                    Principios que nos guían
+                </h2>
+                <p class="seccion__descripcion">
+                    Los valores que definen nuestra forma de trabajar y de relacionarnos 
+                    con nuestros clientes y equipo.
+                </p>
+            </div>
+            
+            <!-- Grid de valores -->
+            <div class="valores__grid">
+                <!-- Valor 1 -->
+                <div class="tarjeta-valor">
+                    <div class="tarjeta-valor__numero">01</div>
+                    <div class="tarjeta-valor__icono">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="tarjeta-valor__titulo">Excelencia</h3>
+                    <p class="tarjeta-valor__descripcion">
+                        Buscamos la perfección en cada proyecto, atendiendo cada detalle 
+                        con el máximo cuidado y profesionalismo.
+                    </p>
+                </div>
+                
+                <!-- Valor 2 -->
+                <div class="tarjeta-valor">
+                    <div class="tarjeta-valor__numero">02</div>
+                    <div class="tarjeta-valor__icono">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="tarjeta-valor__titulo">Innovación</h3>
+                    <p class="tarjeta-valor__descripcion">
+                        Estamos en constante búsqueda de nuevas tecnologías y metodologías 
+                        para ofrecer soluciones vanguardistas.
+                    </p>
+                </div>
+                
+                <!-- Valor 3 -->
+                <div class="tarjeta-valor">
+                    <div class="tarjeta-valor__numero">03</div>
+                    <div class="tarjeta-valor__icono">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="tarjeta-valor__titulo">Integridad</h3>
+                    <p class="tarjeta-valor__descripcion">
+                        Actuamos con honestidad y transparencia en todas nuestras 
+                        relaciones comerciales y profesionales.
+                    </p>
+                </div>
+                
+                <!-- Valor 4 -->
+                <div class="tarjeta-valor">
+                    <div class="tarjeta-valor__numero">04</div>
+                    <div class="tarjeta-valor__icono">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="tarjeta-valor__titulo">Colaboración</h3>
+                    <p class="tarjeta-valor__descripcion">
+                        Creemos en el poder del trabajo en equipo y la colaboración 
+                        continua con nuestros clientes.
+                    </p>
+                </div>
+                
+                <!-- Valor 5 -->
+                <div class="tarjeta-valor">
+                    <div class="tarjeta-valor__numero">05</div>
+                    <div class="tarjeta-valor__icono">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="tarjeta-valor__titulo">Pasión</h3>
+                    <p class="tarjeta-valor__descripcion">
+                        Amamos lo que hacemos y lo demostramos en cada proyecto que 
+                        emprendemos con entusiasmo y dedicación.
+                    </p>
+                </div>
+                
+                <!-- Valor 6 -->
+                <div class="tarjeta-valor">
+                    <div class="tarjeta-valor__numero">06</div>
+                    <div class="tarjeta-valor__icono">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="tarjeta-valor__titulo">Resultados</h3>
+                    <p class="tarjeta-valor__descripcion">
+                        Nos enfocamos en generar resultados medibles y tangibles que 
+                        impacten positivamente en tu negocio.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN NUESTRO EQUIPO
+         ======================================== -->
+    <section class="equipo">
+        <div class="contenedor">
+            <!-- Encabezado de la sección -->
+            <div class="seccion__encabezado">
+                <span class="seccion__etiqueta">Nuestro equipo</span>
+                <h2 class="seccion__titulo">
+                    Conoce a los expertos detrás de Hoolix
+                </h2>
+                <p class="seccion__descripcion">
+                    Un equipo multidisciplinario de profesionales apasionados por crear 
+                    experiencias digitales excepcionales.
+                </p>
+            </div>
+            
+            <!-- Grid de miembros del equipo -->
+            <div class="equipo__grid">
+                <!-- Miembro 1 -->
+                <div class="tarjeta-miembro">
+                    <div class="tarjeta-miembro__imagen">
+                        <div class="imagen-placeholder imagen-placeholder--avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-miembro__info">
+                        <h3 class="tarjeta-miembro__nombre">María González</h3>
+                        <p class="tarjeta-miembro__cargo">CEO & Co-fundadora</p>
+                        <p class="tarjeta-miembro__descripcion">
+                            Estratega digital con más de 10 años de experiencia en 
+                            transformación digital empresarial.
+                        </p>
+                        <!-- Redes sociales del miembro -->
+                        <div class="tarjeta-miembro__redes">
+                            <a href="#" class="red-social" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="red-social" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Miembro 2 -->
+                <div class="tarjeta-miembro">
+                    <div class="tarjeta-miembro__imagen">
+                        <div class="imagen-placeholder imagen-placeholder--avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-miembro__info">
+                        <h3 class="tarjeta-miembro__nombre">Carlos Rodríguez</h3>
+                        <p class="tarjeta-miembro__cargo">CTO & Co-fundador</p>
+                        <p class="tarjeta-miembro__descripcion">
+                            Arquitecto de software especializado en desarrollo web y 
+                            aplicaciones móviles escalables.
+                        </p>
+                        <!-- Redes sociales del miembro -->
+                        <div class="tarjeta-miembro__redes">
+                            <a href="#" class="red-social" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="red-social" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Miembro 3 -->
+                <div class="tarjeta-miembro">
+                    <div class="tarjeta-miembro__imagen">
+                        <div class="imagen-placeholder imagen-placeholder--avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-miembro__info">
+                        <h3 class="tarjeta-miembro__nombre">Ana Martínez</h3>
+                        <p class="tarjeta-miembro__cargo">Directora Creativa</p>
+                        <p class="tarjeta-miembro__descripcion">
+                            Diseñadora UX/UI con pasión por crear interfaces intuitivas 
+                            y experiencias memorables.
+                        </p>
+                        <!-- Redes sociales del miembro -->
+                        <div class="tarjeta-miembro__redes">
+                            <a href="#" class="red-social" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="red-social" aria-label="Behance">
+                                <i class="fab fa-behance"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Miembro 4 -->
+                <div class="tarjeta-miembro">
+                    <div class="tarjeta-miembro__imagen">
+                        <div class="imagen-placeholder imagen-placeholder--avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-miembro__info">
+                        <h3 class="tarjeta-miembro__nombre">Juan López</h3>
+                        <p class="tarjeta-miembro__cargo">Director de Marketing</p>
+                        <p class="tarjeta-miembro__descripcion">
+                            Especialista en estrategias digitales data-driven y 
+                            crecimiento de marca.
+                        </p>
+                        <!-- Redes sociales del miembro -->
+                        <div class="tarjeta-miembro__redes">
+                            <a href="#" class="red-social" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="red-social" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Miembro 5 -->
+                <div class="tarjeta-miembro">
+                    <div class="tarjeta-miembro__imagen">
+                        <div class="imagen-placeholder imagen-placeholder--avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-miembro__info">
+                        <h3 class="tarjeta-miembro__nombre">Laura Hernández</h3>
+                        <p class="tarjeta-miembro__cargo">Desarrolladora Senior</p>
+                        <p class="tarjeta-miembro__descripcion">
+                            Full-stack developer apasionada por el código limpio y las 
+                            mejores prácticas.
+                        </p>
+                        <!-- Redes sociales del miembro -->
+                        <div class="tarjeta-miembro__redes">
+                            <a href="#" class="red-social" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="red-social" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Miembro 6 -->
+                <div class="tarjeta-miembro">
+                    <div class="tarjeta-miembro__imagen">
+                        <div class="imagen-placeholder imagen-placeholder--avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="tarjeta-miembro__info">
+                        <h3 class="tarjeta-miembro__nombre">Diego Ramírez</h3>
+                        <p class="tarjeta-miembro__cargo">Project Manager</p>
+                        <p class="tarjeta-miembro__descripcion">
+                            Gestor de proyectos ágiles enfocado en entregar resultados 
+                            excepcionales a tiempo.
+                        </p>
+                        <!-- Redes sociales del miembro -->
+                        <div class="tarjeta-miembro__redes">
+                            <a href="#" class="red-social" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="red-social" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN CIFRAS / ESTADÍSTICAS
+         ======================================== -->
+    <section class="estadisticas-empresa">
+        <div class="contenedor">
+            <!-- Encabezado de la sección -->
+            <div class="seccion__encabezado seccion__encabezado--centrado">
+                <span class="seccion__etiqueta">Nuestro impacto</span>
+                <h2 class="seccion__titulo">
+                    Números que hablan por nosotros
+                </h2>
+            </div>
+            
+            <!-- Grid de estadísticas -->
+            <div class="estadisticas__grid">
+                <div class="estadistica-grande">
+                    <div class="estadistica-grande__icono">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="estadistica-grande__numero" data-contador="200" data-sufijo="+">0</div>
+                    <div class="estadistica-grande__texto">Proyectos completados</div>
+                </div>
+                
+                <div class="estadistica-grande">
+                    <div class="estadistica-grande__icono">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <div class="estadistica-grande__numero" data-contador="98" data-sufijo="%">0</div>
+                    <div class="estadistica-grande__texto">Clientes satisfechos</div>
+                </div>
+                
+                <div class="estadistica-grande">
+                    <div class="estadistica-grande__icono">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="estadistica-grande__numero" data-contador="5" data-sufijo="+">0</div>
+                    <div class="estadistica-grande__texto">Años de experiencia</div>
+                </div>
+                
+                <div class="estadistica-grande">
+                    <div class="estadistica-grande__icono">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="estadistica-grande__numero" data-contador="15" data-sufijo="+">0</div>
+                    <div class="estadistica-grande__texto">Premios ganados</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN DE LLAMADO A LA ACCIÓN (CTA)
+         ======================================== -->
+    <section class="cta">
+        <div class="contenedor">
+            <div class="cta__contenido">
+                <h2 class="cta__titulo">
+                    ¿Quieres formar parte de nuestra historia?
+                </h2>
+                <p class="cta__descripcion">
+                    Únete a nuestro equipo o conversemos sobre cómo podemos ayudarte a 
+                    alcanzar tus objetivos digitales.
+                </p>
+                <div class="cta__acciones">
+                    <a href="contacto.html" class="boton boton--primario boton--grande">
+                        Iniciar conversación
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PIE DE PÁGINA
+         ======================================== -->
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <!-- Contenido principal del footer -->
+            <div class="pie-pagina__contenido">
+                <!-- Columna 1: Información de la empresa -->
+                <div class="pie-pagina__columna pie-pagina__columna--principal">
+                    <div class="pie-pagina__logo">
+                        <span class="logo__texto">Hoolix</span>
+                        <span class="logo__punto">.</span>
+                    </div>
+                    <p class="pie-pagina__descripcion">
+                        Agencia digital moderna especializada en crear experiencias 
+                        digitales excepcionales que transforman negocios.
+                    </p>
+                    <!-- Redes sociales -->
+                    <div class="redes-sociales">
+                        <a href="https://facebook.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://youtube.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: Enlaces rápidos -->
+                <div class="pie-pagina__columna">
+                    <h4 class="pie-pagina__titulo">Enlaces rápidos</h4>
+                    <ul class="pie-pagina__lista pie-pagina__lista--compacta">
+                        <li><a href="index.html" class="pie-pagina__enlace">Inicio</a></li>
+                        <li><a href="servicios.html" class="pie-pagina__enlace">Servicios</a></li>
+                        <li><a href="portafolio.html" class="pie-pagina__enlace">Portafolio</a></li>
+                        <li><a href="nosotros.html" class="pie-pagina__enlace">Nosotros</a></li>
+                        <li><a href="contacto.html" class="pie-pagina__enlace">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3: Servicios -->
+                <div class="pie-pagina__columna">
+                    <h4 class="pie-pagina__titulo">Servicios</h4>
+                    <ul class="pie-pagina__lista pie-pagina__lista--compacta">
+                        <li><a href="servicios.html#diseno-ux-ui" class="pie-pagina__enlace">Diseño UX/UI</a></li>
+                        <li><a href="servicios.html#desarrollo-web" class="pie-pagina__enlace">Desarrollo Web</a></li>
+                        <li><a href="servicios.html#desarrollo-apps" class="pie-pagina__enlace">Apps Móviles</a></li>
+                        <li><a href="servicios.html#marketing-digital" class="pie-pagina__enlace">Marketing Digital</a></li>
+                        <li><a href="servicios.html#consultoria-creativa" class="pie-pagina__enlace">Consultoría</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 4: Contacto -->
+                <div class="pie-pagina__columna">
+                    <h4 class="pie-pagina__titulo">Contacto</h4>
+                    <ul class="pie-pagina__lista pie-pagina__lista--contacto pie-pagina__lista--compacta">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Santo Domingo, RD</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+18095551234" class="pie-pagina__enlace">+1 (809) 555-1234</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@hoolix.com" class="pie-pagina__enlace">info@hoolix.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Línea divisoria -->
+            <div class="pie-pagina__divisor"></div>
+            
+            <!-- Copyright y enlaces legales -->
+            <div class="pie-pagina__inferior">
+                <div class="pie-pagina__copyright">
+                    <span class="copyright__icono">
+                        <i class="fas fa-code"></i>
+                    </span>
+                    <span class="copyright__texto">
+                        <strong>2026 Hoolix</strong> · Diseñado con pasión · Todos los derechos reservados
+                    </span>
+                </div>
+                <nav class="pie-pagina__legales" aria-label="Enlaces legales">
+                    <a href="#" class="enlace-legal">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Privacidad</span>
+                    </a>
+                    <a href="#" class="enlace-legal">
+                        <i class="fas fa-file-contract"></i>
+                        <span>Términos</span>
+                    </a>
+                    <a href="#" class="enlace-legal">
+                        <i class="fas fa-cookie-bite"></i>
+                        <span>Cookies</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón de volver arriba -->
+    <button class="boton-scroll-arriba" id="boton-scroll-arriba" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Script principal de JavaScript -->
+    <script src="js/main.js"></script>
+    
+</body>
+</html>

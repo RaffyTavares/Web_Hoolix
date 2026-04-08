@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios de Hoolix - Diseño UX/UI, Desarrollo Web y Apps, Marketing Digital y Consultoría Creativa">
+    <meta name="keywords" content="diseño UX/UI, desarrollo web, apps móviles, marketing digital, consultoría, branding">
+    
+    <!-- Título de la página -->
+    <title>Servicios - Hoolix | Agencia Digital</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="css/estilos.css">
+    
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- ========================================
+         ENCABEZADO Y NAVEGACIÓN PRINCIPAL
+         ======================================== -->
+    <header class="encabezado" id="encabezado">
+        <nav class="navegacion contenedor">
+            <!-- Logo de la empresa -->
+            <div class="navegacion__logo">
+                <a href="index.html" class="logo">
+                    <span class="logo__texto">Hoolix</span>
+                    <span class="logo__punto">.</span>
+                </a>
+            </div>
+            
+            <!-- Menú de navegación principal -->
+            <ul class="navegacion__menu" id="menu-navegacion">
+                <li class="navegacion__item">
+                    <a href="index.html" class="navegacion__enlace">Inicio</a>
+                </li>
+                <li class="navegacion__item">
+                    <a href="servicios.html" class="navegacion__enlace navegacion__enlace--activo">Servicios</a>
+                </li>
+                <li class="navegacion__item">
+                    <a href="portafolio.html" class="navegacion__enlace">Portafolio</a>
+                </li>
+                <li class="navegacion__item">
+                    <a href="nosotros.html" class="navegacion__enlace">Nosotros</a>
+                </li>
+                <li class="navegacion__item">
+                    <a href="contacto.html" class="navegacion__enlace navegacion__enlace--destacado">Contacto</a>
+                </li>
+            </ul>
+            
+            <!-- Botón hamburguesa para menú móvil -->
+            <button class="navegacion__toggle" id="boton-menu" aria-label="Abrir menú de navegación">
+                <span class="navegacion__toggle-linea"></span>
+                <span class="navegacion__toggle-linea"></span>
+                <span class="navegacion__toggle-linea"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ========================================
+         BANNER DE PÁGINA INTERNA
+         ======================================== -->
+    <section class="banner-interno">
+        <div class="contenedor">
+            <div class="banner-interno__contenido">
+                <h1 class="banner-interno__titulo">Nuestros Servicios</h1>
+                <p class="banner-interno__descripcion">
+                    Soluciones digitales completas para impulsar tu negocio
+                </p>
+                <!-- Breadcrumb / Ruta de navegación -->
+                <nav class="breadcrumb">
+                    <a href="index.html" class="breadcrumb__enlace">Inicio</a>
+                    <span class="breadcrumb__separador">/</span>
+                    <span class="breadcrumb__actual">Servicios</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICIO 1: DISEÑO UX/UI
+         ======================================== -->
+    <section class="servicio-detalle" id="diseno-ux-ui">
+        <div class="contenedor">
+            <div class="servicio-detalle__contenido">
+                <!-- Información del servicio -->
+                <div class="servicio-detalle__info">
+                    <div class="servicio-detalle__icono">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h2 class="servicio-detalle__titulo">Diseño UX/UI</h2>
+                    <p class="servicio-detalle__descripcion">
+                        Creamos experiencias de usuario excepcionales que combinan estética 
+                        visual con funcionalidad intuitiva. Nuestro enfoque centrado en el 
+                        usuario garantiza interfaces que no solo se ven bien, sino que 
+                        funcionan perfectamente.
+                    </p>
+                    
+                    <!-- Características del servicio -->
+                    <div class="servicio-caracteristicas">
+                        <h3 class="servicio-caracteristicas__titulo">¿Qué incluye?</h3>
+                        <ul class="servicio-caracteristicas__lista">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Investigación de usuarios:</strong> Análisis profundo 
+                                    del comportamiento y necesidades de tu audiencia.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Arquitectura de información:</strong> Organización 
+                                    lógica y eficiente del contenido.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Wireframing y prototipado:</strong> Diseños 
+                                    interactivos para validar ideas antes del desarrollo.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Diseño visual:</strong> Interfaces atractivas y 
+                                    alineadas con tu identidad de marca.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Testing de usabilidad:</strong> Pruebas con usuarios 
+                                    reales para optimizar la experiencia.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Design System:</strong> Biblioteca de componentes 
+                                    reutilizables y escalables.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Botón de acción -->
+                    <a href="contacto.html" class="boton boton--primario">
+                        Solicitar cotización
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Imagen ilustrativa -->
+                <div class="servicio-detalle__imagen">
+                    <div class=" imagen-placeholder--servicio">
+                       <img src="img/UI-UX.jpg" alt="UI/UX">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICIO 2: DESARROLLO WEB
+         ======================================== -->
+    <section class="servicio-detalle servicio-detalle--invertido" id="desarrollo-web">
+        <div class="contenedor">
+            <div class="servicio-detalle__contenido">
+                <!-- Imagen ilustrativa -->
+                <div class="servicio-detalle__imagen">
+                    <div class=" imagen-placeholder--servicio">
+                        <img src="img/Desarrollo-Web.jpg" alt="Desarrollo Web">
+                    </div>
+                </div>
+                
+                <!-- Información del servicio -->
+                <div class="servicio-detalle__info">
+                    <div class="servicio-detalle__icono">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h2 class="servicio-detalle__titulo">Desarrollo Web</h2>
+                    <p class="servicio-detalle__descripcion">
+                        Construimos sitios web modernos, rápidos y escalables utilizando las 
+                        últimas tecnologías y frameworks. Desde landing pages hasta plataformas 
+                        complejas, desarrollamos soluciones web que impulsan tu negocio.
+                    </p>
+                    
+                    <!-- Características del servicio -->
+                    <div class="servicio-caracteristicas">
+                        <h3 class="servicio-caracteristicas__titulo">¿Qué incluye?</h3>
+                        <ul class="servicio-caracteristicas__lista">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Sitios web corporativos:</strong> Presencia digital 
+                                    profesional para tu empresa.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>E-commerce:</strong> Tiendas online completas con 
+                                    pasarelas de pago integradas.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Aplicaciones web:</strong> Sistemas web personalizados 
+                                    para tu negocio.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>CMS personalizados:</strong> Gestión de contenido 
+                                    fácil y flexible.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Optimización SEO:</strong> Mejor posicionamiento en 
+                                    motores de búsqueda.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Responsive Design:</strong> Perfecta adaptación a 
+                                    todos los dispositivos.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Botón de acción -->
+                    <a href="contacto.html" class="boton boton--primario">
+                        Solicitar cotización
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICIO 3: DESARROLLO DE APPS
+         ======================================== -->
+    <section class="servicio-detalle" id="desarrollo-apps">
+        <div class="contenedor">
+            <div class="servicio-detalle__contenido">
+                <!-- Información del servicio -->
+                <div class="servicio-detalle__info">
+                    <div class="servicio-detalle__icono">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h2 class="servicio-detalle__titulo">Desarrollo de Aplicaciones Móviles</h2>
+                    <p class="servicio-detalle__descripcion">
+                        Desarrollamos aplicaciones móviles nativas e híbridas que ofrecen 
+                        rendimiento excepcional y experiencias memorables en iOS y Android. 
+                        Transformamos tu idea en una app funcional y escalable.
+                    </p>
+                    
+                    <!-- Características del servicio -->
+                    <div class="servicio-caracteristicas">
+                        <h3 class="servicio-caracteristicas__titulo">¿Qué incluye?</h3>
+                        <ul class="servicio-caracteristicas__lista">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Apps iOS:</strong> Desarrollo nativo para iPhone 
+                                    y iPad con Swift.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Apps Android:</strong> Aplicaciones nativas con 
+                                    Kotlin y Java.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Apps híbridas:</strong> Desarrollo multiplataforma 
+                                    con React Native o Flutter.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Progressive Web Apps (PWA):</strong> Apps web con 
+                                    funcionalidades móviles.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Integración de APIs:</strong> Conexión con servicios 
+                                    externos y backends.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Publicación en stores:</strong> Gestión completa del 
+                                    proceso de publicación.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Botón de acción -->
+                    <a href="contacto.html" class="boton boton--primario">
+                        Solicitar cotización
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Imagen ilustrativa -->
+                <div class="servicio-detalle__imagen">
+                    <div class="imagen-placeholder imagen-placeholder--servicio">
+                         <img src="img/DesarrolloApps.jpg" alt="Desarrollo Apps">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICIO 4: MARKETING DIGITAL
+         ======================================== -->
+    <section class="servicio-detalle servicio-detalle--invertido" id="marketing-digital">
+        <div class="contenedor">
+            <div class="servicio-detalle__contenido">
+                <!-- Imagen ilustrativa -->
+                <div class="servicio-detalle__imagen">
+                    <div class="imagen-placeholder imagen-placeholder--servicio">
+                       <img src="img/MarketingDigital.jpg" alt="Marketing Digital">
+                    </div>
+                </div>
+                
+                <!-- Información del servicio -->
+                <div class="servicio-detalle__info">
+                    <div class="servicio-detalle__icono">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h2 class="servicio-detalle__titulo">Marketing Digital</h2>
+                    <p class="servicio-detalle__descripcion">
+                        Estrategias de marketing digital data-driven que aumentan tu visibilidad 
+                        online, generan leads cualificados y maximizan tu retorno de inversión. 
+                        Te ayudamos a alcanzar a tu audiencia en el momento correcto.
+                    </p>
+                    
+                    <!-- Características del servicio -->
+                    <div class="servicio-caracteristicas">
+                        <h3 class="servicio-caracteristicas__titulo">¿Qué incluye?</h3>
+                        <ul class="servicio-caracteristicas__lista">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>SEO (Posicionamiento orgánico):</strong> Mejora tu 
+                                    ranking en Google.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>SEM (Publicidad en buscadores):</strong> Campañas 
+                                    efectivas en Google Ads.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Social Media Marketing:</strong> Gestión profesional 
+                                    de redes sociales.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Content Marketing:</strong> Creación de contenido 
+                                    valioso y relevante.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Email Marketing:</strong> Campañas automatizadas y 
+                                    segmentadas.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Analytics y reporting:</strong> Medición y análisis 
+                                    de resultados.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Botón de acción -->
+                    <a href="contacto.html" class="boton boton--primario">
+                        Solicitar cotización
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICIO 5: CONSULTORÍA CREATIVA
+         ======================================== -->
+    <section class="servicio-detalle" id="consultoria-creativa">
+        <div class="contenedor">
+            <div class="servicio-detalle__contenido">
+                <!-- Información del servicio -->
+                <div class="servicio-detalle__info">
+                    <div class="servicio-detalle__icono">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h2 class="servicio-detalle__titulo">Consultoría Creativa</h2>
+                    <p class="servicio-detalle__descripcion">
+                        Asesoramiento estratégico para transformar tu visión en soluciones 
+                        digitales innovadoras. Analizamos tu negocio, identificamos 
+                        oportunidades y diseñamos estrategias efectivas para el crecimiento 
+                        digital.
+                    </p>
+                    
+                    <!-- Características del servicio -->
+                    <div class="servicio-caracteristicas">
+                        <h3 class="servicio-caracteristicas__titulo">¿Qué incluye?</h3>
+                        <ul class="servicio-caracteristicas__lista">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Estrategia digital:</strong> Roadmap completo para 
+                                    tu transformación digital.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Auditorías web:</strong> Análisis exhaustivo de tu 
+                                    presencia digital actual.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Análisis de competencia:</strong> Benchmarking y 
+                                    oportunidades de mercado.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Optimización de procesos:</strong> Mejora de flujos 
+                                    de trabajo digitales.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Plan de implementación:</strong> Hoja de ruta 
+                                    detallada con prioridades.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Acompañamiento continuo:</strong> Soporte en la 
+                                    ejecución de la estrategia.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Botón de acción -->
+                    <a href="contacto.html" class="boton boton--primario">
+                        Solicitar cotización
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Imagen ilustrativa -->
+                <div class="servicio-detalle__imagen">
+                    <div class="imagen-placeholder imagen-placeholder--servicio">
+                        <img src="img/ConsultoriaCreativa.jpg" alt="ConsultoriaCreativa">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICIO 6: BRANDING
+         ======================================== -->
+    <section class="servicio-detalle servicio-detalle--invertido" id="branding">
+        <div class="contenedor">
+            <div class="servicio-detalle__contenido">
+                <!-- Imagen ilustrativa -->
+                <div class="servicio-detalle__imagen">
+                    <div class="imagen-placeholder imagen-placeholder--servicio">
+                        <img src="img/Branding.jpg" alt="Branding">
+                    </div>
+                </div>
+                
+                <!-- Información del servicio -->
+                <div class="servicio-detalle__info">
+                    <div class="servicio-detalle__icono">
+                        <i class="fas fa-trademark"></i>
+                    </div>
+                    <h2 class="servicio-detalle__titulo">Branding Digital</h2>
+                    <p class="servicio-detalle__descripcion">
+                        Construimos identidades de marca sólidas y memorables que destacan en 
+                        el mercado digital. Desde la conceptualización hasta la implementación, 
+                        creamos marcas que conectan emocionalmente con tu audiencia.
+                    </p>
+                    
+                    <!-- Características del servicio -->
+                    <div class="servicio-caracteristicas">
+                        <h3 class="servicio-caracteristicas__titulo">¿Qué incluye?</h3>
+                        <ul class="servicio-caracteristicas__lista">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Identidad corporativa:</strong> Logo, paleta de 
+                                    colores, tipografías y elementos visuales.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Diseño de logotipo:</strong> Creación de logo único 
+                                    y memorable.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Manual de marca:</strong> Guía completa de uso de 
+                                    tu identidad.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Rebranding:</strong> Renovación y modernización de 
+                                    marcas existentes.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Papelería corporativa:</strong> Diseño de tarjetas, 
+                                    documentos y materiales.
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Brand guidelines:</strong> Estrategia de comunicación 
+                                    y tono de voz.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Botón de acción -->
+                    <a href="contacto.html" class="boton boton--primario">
+                        Solicitar cotización
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN DE LLAMADO A LA ACCIÓN (CTA)
+         ======================================== -->
+    <section class="cta">
+        <div class="contenedor">
+            <div class="cta__contenido">
+                <h2 class="cta__titulo">
+                    ¿Necesitas una solución personalizada?
+                </h2>
+                <p class="cta__descripcion">
+                    Cada proyecto es único. Conversemos sobre tus necesidades y diseñemos 
+                    una solución a tu medida.
+                </p>
+                <div class="cta__acciones">
+                    <a href="contacto.html" class="boton boton--primario boton--grande">
+                        Solicitar consulta gratuita
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PIE DE PÁGINA
+         ======================================== -->
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <!-- Contenido principal del footer -->
+            <div class="pie-pagina__contenido">
+                <!-- Columna 1: Información de la empresa -->
+                <div class="pie-pagina__columna pie-pagina__columna--principal">
+                    <div class="pie-pagina__logo">
+                        <span class="logo__texto">Hoolix</span>
+                        <span class="logo__punto">.</span>
+                    </div>
+                    <p class="pie-pagina__descripcion">
+                        Agencia digital moderna especializada en crear experiencias 
+                        digitales excepcionales que transforman negocios.
+                    </p>
+                    <!-- Redes sociales -->
+                    <div class="redes-sociales">
+                        <a href="https://facebook.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://youtube.com" class="redes-sociales__enlace" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: Enlaces rápidos -->
+                <div class="pie-pagina__columna">
+                    <h4 class="pie-pagina__titulo">Enlaces rápidos</h4>
+                    <ul class="pie-pagina__lista pie-pagina__lista--compacta">
+                        <li><a href="index.html" class="pie-pagina__enlace">Inicio</a></li>
+                        <li><a href="servicios.html" class="pie-pagina__enlace">Servicios</a></li>
+                        <li><a href="portafolio.html" class="pie-pagina__enlace">Portafolio</a></li>
+                        <li><a href="nosotros.html" class="pie-pagina__enlace">Nosotros</a></li>
+                        <li><a href="contacto.html" class="pie-pagina__enlace">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3: Servicios -->
+                <div class="pie-pagina__columna">
+                    <h4 class="pie-pagina__titulo">Servicios</h4>
+                    <ul class="pie-pagina__lista pie-pagina__lista--compacta">
+                        <li><a href="servicios.html#diseno-ux-ui" class="pie-pagina__enlace">Diseño UX/UI</a></li>
+                        <li><a href="servicios.html#desarrollo-web" class="pie-pagina__enlace">Desarrollo Web</a></li>
+                        <li><a href="servicios.html#desarrollo-apps" class="pie-pagina__enlace">Apps Móviles</a></li>
+                        <li><a href="servicios.html#marketing-digital" class="pie-pagina__enlace">Marketing Digital</a></li>
+                        <li><a href="servicios.html#consultoria-creativa" class="pie-pagina__enlace">Consultoría</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 4: Contacto -->
+                <div class="pie-pagina__columna">
+                    <h4 class="pie-pagina__titulo">Contacto</h4>
+                    <ul class="pie-pagina__lista pie-pagina__lista--contacto pie-pagina__lista--compacta">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Santo Domingo, RD</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+18095551234" class="pie-pagina__enlace">+1 (809) 555-1234</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@hoolix.com" class="pie-pagina__enlace">info@hoolix.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Línea divisoria -->
+            <div class="pie-pagina__divisor"></div>
+            
+            <!-- Copyright y enlaces legales -->
+            <div class="pie-pagina__inferior">
+                <div class="pie-pagina__copyright">
+                    <span class="copyright__icono">
+                        <i class="fas fa-code"></i>
+                    </span>
+                    <span class="copyright__texto">
+                        <strong>2026 Hoolix</strong> · Diseñado con pasión · Todos los derechos reservados
+                    </span>
+                </div>
+                <nav class="pie-pagina__legales" aria-label="Enlaces legales">
+                    <a href="#" class="enlace-legal">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Privacidad</span>
+                    </a>
+                    <a href="#" class="enlace-legal">
+                        <i class="fas fa-file-contract"></i>
+                        <span>Términos</span>
+                    </a>
+                    <a href="#" class="enlace-legal">
+                        <i class="fas fa-cookie-bite"></i>
+                        <span>Cookies</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón de volver arriba -->
+    <button class="boton-scroll-arriba" id="boton-scroll-arriba" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Script principal de JavaScript -->
+    <script src="js/main.js"></script>
+    
+</body>
+</html>
